@@ -31,7 +31,7 @@ You can get the calculated values for `soundEngineSongParams.asm` by generating 
 | loopAddress | 0x3FFC  | 
 | loopBank | 0x3FFE  | 
 
-I will automate the looping values here in ta future update.
+I will automate the looping values here in the future update.
 
 ### Changing the start bank for song data
 Since the player is .vgm based your music will likely take more than one ROM bank. The default settings assume that your song data starts in bank 1. If you want to use a custom starting bank for your song data, you will need to change `DMVGM_START_BANK` in `soundEngineConstants.asm`
