@@ -4,8 +4,8 @@ To add this player to your RGBDS game boy assembly ROM you will need to use the 
 You will need to include the exported music data like this:
 
 ```asm
-SECTION "SoundData0",ROMX,BANK[1]"
-incbin "ExampleData/gyrus/gyrus0.bin
+SECTION "SoundData0",ROMX,BANK[1]
+incbin "ExampleData/gyrus/gyrus0.bin"
 ....
 ....
 SECTION "SoundData9",ROMX,BANK[3]
