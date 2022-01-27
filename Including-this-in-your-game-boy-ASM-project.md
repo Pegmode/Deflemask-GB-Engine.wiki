@@ -15,6 +15,14 @@ incbin "ExampleData/gyrus/gyrus2.bin"
 To initialize the song call `DMEngineInit`. You need to make this call every time you start a new song.
 
 To start your song, load the value 1 into `[SoundStatus]`, then at the rate of your module call `DMEngineUpdate`.
+  
+Start song example:
+```asm
+startSong:
+    call DMEngineInit; need to initialize every time you call start song
+    ld a, 1; 1 = song is playing
+    ld [SoundStatus],a
+```
 
 To stop the song, call `stopMusic`
 
@@ -24,7 +32,7 @@ If your song uses looping you will need to update `soundEngineSongParams.asm` to
 ##### Hacky temporary solution
 You can get the calculated values for `soundEngineSongParams.asm` by generating a rom from the converter. You can also get custom timer interrupt values from here. You can then copy the values from the following addresses:
 
-| label name | address in ROM | 
+| label name | address in ROM [(for 0.6)](https://github.com/Pegmode/-DeflemaskGBVGM-/releases/tag/0.6) | 
 | ------------- | ------------- | 
 | tmaMod | 0x3FFA  | 
 | tmaTac | 0x3FFB | 
