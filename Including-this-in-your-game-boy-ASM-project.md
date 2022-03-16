@@ -1,5 +1,6 @@
 # Including this in your game boy ASM project
-To add this player to your RGBDS game boy assembly ROM you will need to use the `-bin` option in the converter (DeflemaskGBVGMConverter.exe). 
+Start by ensuring you have downloaded [the latest release](https://github.com/Pegmode/Deflemask-GB-Engine/releases/latest).
+To add this player to your RGBDS game boy assembly ROM you will need to use the `-bin` option in the converter (DeflemaskGBVGMConverter.exe).
 
 You will need to include the exported music data like this:
 
